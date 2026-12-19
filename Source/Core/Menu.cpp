@@ -67,7 +67,7 @@ void Menu::sendLoadLevelMessage() {
 }
 
 void Menu::drawLevelOptionsSelection() {
-    fb::LevelReportingAsset* reportingAsset = *reinterpret_cast<fb::LevelReportingAsset**>(0x141F0B5B0);
+    fb::LevelReportingAsset* reportingAsset = *reinterpret_cast<fb::LevelReportingAsset**>(offsets::g_levelListReportingAsset);
     if (!reportingAsset) {
         return;
     }
